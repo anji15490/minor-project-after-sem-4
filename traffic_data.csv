@@ -1,0 +1,5 @@
+timestamp,location,vehicle_count,average_speed,weather,incident
+2024-06-01 08:00:00,Intersection A,120,35,Clear,0
+2024-06-01 09:00:00,Intersection A,150,30,Rain,0
+2024-06-01 08:00:00,Intersection B,80,40,Clear,0
+2024-06-01 09:00:00,Intersection B,200,25,Clear,1
